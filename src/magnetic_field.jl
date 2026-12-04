@@ -106,7 +106,7 @@ end
     get_mlt(time, 𝐫)
     get_mlt(A; dim = nothing)
 
-Get Magnetic Local Time (MLT) from a GEO position `𝐫` (Cartesian, or a `CoordinateVector` in any system) and `time`.
+Get Magnetic Local Time (MLT) from a GEO position `𝐫` (Cartesian, or a tagged GeoCotrans.jl position in any system) and `time`.
 `A` is a time series of GEO positions (e.g. `DimArray`, `KeyedArray`, or `Timed(A, times; dim)`, see TimeseriesUtilities.jl);
 returns MLT per time in the same container.
 """
