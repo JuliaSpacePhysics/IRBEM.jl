@@ -85,6 +85,9 @@ end
     @test result.Bmag ≈ fill(true_Bl, n)
     @test approx(get_field_multi(t, x, maginput; kext), (true_Bgeo, true_Bl))
     @test approx(result, get_field_multi(ts, xs, maginput_array_nt; kext))
+
+    alt, lat, lon = [600, 620, 640], [60, 58, 56], [50, 46, 42]
+    @test approx(get_field_multi(ts, (alt, lat, lon)), get_field_multi(ts, collect(zip(alt, lat, lon))))
 end
 
 @testitem "get_bderivs" setup = [Share] begin

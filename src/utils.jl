@@ -26,7 +26,8 @@ function prepare_irbem(time, x, maginput = (;); coord = nothing, kext = OPQ77, o
     (x1, x2, x3), sysaxes = _loc(x, coord)
     iyear, idoy, ut = decompose_time(time)
     n = length(ut)
-    length(x1) == n || throw(DimensionMismatch("got $n time(s) but $(length(x1)) position(s)"))
+    n == length(x1) == length(x2) == length(x3) ||
+        throw(DimensionMismatch("got $n time(s) and position component lengths $(length(x1)), $(length(x2)), $(length(x3))"))
     p = (;
         ntime = Int32(n), kext = parse_kext(kext), options = prepare_options(options), sysaxes = Int32(sysaxes),
         iyear, idoy, ut, x1, x2, x3, maginput = prepare_maginput(maginput, n),

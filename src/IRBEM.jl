@@ -62,7 +62,7 @@ include("utils.jl")
 const SIG = """time, x, maginput=(; ); coord="GDZ", kext=OPQ77, options=(0, 0, 0, 0, 0)"""
 const SIG_DOC = """
 - `time`: Date and time (DateTime, Vector{DateTime}, or String)
-- `x`: Position as a 3-vector, a 3×n array, or a vector of 3-vectors or 3-tuples (one per time)
+- `x`: A 3-vector, a 3×n matrix, a vector of 3-vectors or 3-tuples, or a tuple of three component vectors (one position per time)
 - `coord` (optional): IRBEM name of the coordinate system of raw `x` (default: "GDZ"); not allowed for tagged GeoCotrans.jl positions
 - `kext` (optional): External field model (default: `OPQ77`)
 - `options` (optional): IRBEM model options, 5 integers (default: all 0)
