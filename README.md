@@ -44,7 +44,7 @@ Positions are raw components (vector, 3×n matrix, vector of vectors or tuples) 
 (`"GDZ"` default, `"GEO"`, `"GSM"`, `"GSE"`, `"SM"`, `"GEI"`, `"MAG"`, `"SPH"`, `"RLL"`, `"HEE"`, `"HAE"`, `"HEEQ"`, `"TOD"`, `"J2000"`, `"TEME"`),
 in [IRBEM's component order](https://prbem.github.io/IRBEM/api/general_information.html#coordinate-systems).
 
-[GeoCotrans.jl](https://github.com/JuliaSpacePhysics/GeoCotrans.jl) `CoordinateVector`s are also accepted; their type gives the system, so omit `coord`.
+[GeoCotrans.jl](https://github.com/JuliaSpacePhysics/GeoCotrans.jl) tagged positions (`GEO(x, y, z)`, `SphericalPoint(frame, r, θ, φ)`, `GeodeticPoint(lat, lon, alt)`) are also accepted; their tag gives the system, so omit `coord`.
 
 ## Acknowledgments
 

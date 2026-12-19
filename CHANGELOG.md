@@ -1,5 +1,11 @@
 # Changelog
 
+## Unreleased
+
+### Changed
+
+- **Breaking**: for GeoCotrans.jl positions, pass `GeodeticPoint(lat, lon, alt)` instead of `GDZ(lat, lon, alt)`, and `SphericalPoint(frame, r, θ, φ)` instead of a spherical `CoordinateVector`; `GEO(x, y, z)` etc. are unchanged.
+
 ## [0.3.0] - 2026-10-28
 
 ### Changed
