@@ -1,6 +1,6 @@
 # Changelog
 
-## Unreleased
+## [Unreleased]
 
 ### Changed
 
@@ -49,5 +49,6 @@
 - Coordinate systems `TOD` and `TEME`; `HEE`, `HAE`, `HEEQ` and `J2000` now work in `transform` (e.g. `"geo2j2000"`).
 - Calls are safe from multiple threads (serialized).
 
-[unreleased]: https://github.com/JuliaSpacePhysics/IRBEM.jl/compare/v0.2.0...HEAD
+[unreleased]: https://github.com/JuliaSpacePhysics/IRBEM.jl/compare/v0.3.0...HEAD
+[0.3.0]: https://github.com/JuliaSpacePhysics/IRBEM.jl/compare/v0.2.0...v0.3.0
 [0.2.0]: https://github.com/JuliaSpacePhysics/IRBEM.jl/compare/v0.1.7...v0.2.0
