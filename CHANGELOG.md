@@ -2,9 +2,16 @@
 
 ## [Unreleased]
 
+## [0.3.1] - 2026-12-20
+
 ### Changed
 
-- **Breaking**: for GeoCotrans.jl positions, pass `GeodeticPoint(lat, lon, alt)` instead of `GDZ(lat, lon, alt)`, and `SphericalPoint(frame, r, θ, φ)` instead of a spherical `CoordinateVector`; `GEO(x, y, z)` etc. are unchanged.
+- The GeoCotrans.jl extension requires GeoCotrans 0.4 (was 0.3.7): pass positions as `GEO(x, y, z)`, `SphericalPoint(frame, r, θ, φ)` or `GeodeticPoint(lat, lon, alt)`.
+
+### Fixed
+
+- Position components of mismatched lengths throw a `DimensionMismatch` before calling Fortran.
+- `coord_trans` rejects arrays with more than 2 dimensions.
 
 ## [0.3.0] - 2026-10-28
 
@@ -49,6 +56,7 @@
 - Coordinate systems `TOD` and `TEME`; `HEE`, `HAE`, `HEEQ` and `J2000` now work in `transform` (e.g. `"geo2j2000"`).
 - Calls are safe from multiple threads (serialized).
 
-[unreleased]: https://github.com/JuliaSpacePhysics/IRBEM.jl/compare/v0.3.0...HEAD
+[unreleased]: https://github.com/JuliaSpacePhysics/IRBEM.jl/compare/v0.3.1...HEAD
+[0.3.1]: https://github.com/JuliaSpacePhysics/IRBEM.jl/compare/v0.3.0...v0.3.1
 [0.3.0]: https://github.com/JuliaSpacePhysics/IRBEM.jl/compare/v0.2.0...v0.3.0
 [0.2.0]: https://github.com/JuliaSpacePhysics/IRBEM.jl/compare/v0.1.7...v0.2.0
